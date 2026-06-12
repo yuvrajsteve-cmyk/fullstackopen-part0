@@ -79,3 +79,4 @@ sequenceDiagram
     Note right of server: Server saves the note in JSON format
     server-->>browser: HTTP STATUS CODE 201 Created
     deactivate server
+```
